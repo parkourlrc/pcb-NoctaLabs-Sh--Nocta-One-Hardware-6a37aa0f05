@@ -7789,18 +7789,6 @@
 		)
 	)
 	(rectangle
-		(start 69.85 12.7)
-		(end 85.09 38.1)
-		(stroke
-			(width 0)
-			(type dash_dot)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "0936ffb9-86fc-4ba4-aff0-37f84ea81f27")
-	)
-	(rectangle
 		(start 302.26 12.7)
 		(end 370.84 50.8)
 		(stroke
@@ -7969,19 +7957,6 @@
 			(justify left bottom)
 		)
 		(uuid "090bcab7-c16d-48c3-afa8-700ea3dd7955")
-	)
-	(text "DECOUPLING CAPACITOR\n"
-		(exclude_from_sim no)
-		(at 69.85 38.1 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-				(thickness 0.381)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "20ff3d00-d58f-4db8-b039-288f5b5efbaf")
 	)
 	(text "JST BAT CONN"
 		(exclude_from_sim no)
@@ -8196,6 +8171,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2c4edd06-3602-4df0-9aea-8ddaf820ee67")
+	)
+	(junction
+		(at 25.4 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2d236990-4e89-497a-ba55-22a5d2f48201")
 	)
 	(junction
 		(at 104.14 127)
@@ -8993,7 +8974,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 29.21) (xy 77.47 31.75)
+			(xy 25.4 102.87) (xy 25.4 104.14)
 		)
 		(stroke
 			(width 0)
@@ -9523,6 +9504,16 @@
 	)
 	(wire
 		(pts
+			(xy 25.4 93.98) (xy 25.4 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4be709ce-2484-424e-84e0-1df8ef5b20ef")
+	)
+	(wire
+		(pts
 			(xy 323.85 64.77) (xy 335.28 64.77)
 		)
 		(stroke
@@ -9663,7 +9654,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 93.98) (xy 50.8 93.98)
+			(xy 21.59 93.98) (xy 25.4 93.98)
 		)
 		(stroke
 			(width 0)
@@ -10553,16 +10544,6 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 19.05) (xy 77.47 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3783bce-1363-43a4-9ecd-68e574d50c64")
-	)
-	(wire
-		(pts
 			(xy 278.13 35.56) (xy 280.67 35.56)
 		)
 		(stroke
@@ -11100,6 +11081,16 @@
 			(type default)
 		)
 		(uuid "d48137db-c76f-4741-9a8d-6ca8587fa2ff")
+	)
+	(wire
+		(pts
+			(xy 25.4 93.98) (xy 50.8 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d53d5b56-a47f-4b4c-9500-ac9ed1574660")
 	)
 	(wire
 		(pts
@@ -15688,7 +15679,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 48.26 93.98 90)
+		(at 21.59 93.98 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15698,7 +15689,7 @@
 		(dnp no)
 		(uuid "3697395f-8038-4a2b-8db8-146bf5354684")
 		(property "Reference" "#PWR012"
-			(at 52.07 93.98 0)
+			(at 25.4 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15709,7 +15700,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 42.672 93.98 90)
+			(at 16.002 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15719,7 +15710,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 48.26 93.98 0)
+			(at 21.59 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15730,7 +15721,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 93.98 0)
+			(at 21.59 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15741,7 +15732,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 48.26 93.98 0)
+			(at 21.59 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15765,7 +15756,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 77.47 31.75 0)
+		(at 25.4 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15775,7 +15766,7 @@
 		(dnp no)
 		(uuid "37d92dc1-2983-4f2c-abb0-37676c7df7a6")
 		(property "Reference" "#PWR017"
-			(at 77.47 38.1 0)
+			(at 25.4 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15786,7 +15777,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 77.47 35.306 0)
+			(at 25.4 107.696 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15796,7 +15787,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 77.47 31.75 0)
+			(at 25.4 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15807,7 +15798,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 31.75 0)
+			(at 25.4 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15818,7 +15809,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 77.47 31.75 0)
+			(at 25.4 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20241,83 +20232,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VBUS")
-		(at 77.47 19.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "957c8dd5-296d-42ad-8421-dcd28115403a")
-		(property "Reference" "#PWR016"
-			(at 77.47 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VBUS"
-			(at 77.47 15.748 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 77.47 19.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 77.47 19.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 77.47 19.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c47bdb91-b546-4486-ab53-1d51181b6769")
-		)
-		(instances
-			(project "OpenVault"
-				(path "/2a04cc58-1d87-4dc6-ad01-4a119bc48a11"
-					(reference "#PWR016")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 21.59 149.86 0)
 		(unit 1)
@@ -20735,7 +20649,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 77.47 25.4 0)
+		(at 25.4 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20745,7 +20659,7 @@
 		(dnp no)
 		(uuid "9b7f1a99-3179-4844-9a73-185f51b5ba42")
 		(property "Reference" "C3"
-			(at 77.216 23.368 0)
+			(at 25.146 97.028 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20756,7 +20670,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 77.216 27.686 0)
+			(at 25.146 101.346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20767,7 +20681,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 78.4352 29.21 0)
+			(at 26.3652 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20778,7 +20692,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 25.4 0)
+			(at 25.4 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20789,7 +20703,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 77.47 25.4 0)
+			(at 25.4 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20800,7 +20714,7 @@
 			)
 		)
 		(property "LCSC" "C52923"
-			(at 77.47 25.4 0)
+			(at 25.4 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
